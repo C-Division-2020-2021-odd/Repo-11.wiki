@@ -66,7 +66,7 @@ Ans:Atleast 3 flavours
 
 
 |Sl.NO|Objectives|Constraints|Functions|
-|----|------|-------|-------|
+|-----|------|-------|-------|
 |1|Automatic|4 cubic feet|Notification|
 |2|Portable|Budget=4500|Working of the machine for 2-3 hours|
 |3|User friendly|Flavours |Biscuit holder|
