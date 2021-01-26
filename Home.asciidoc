@@ -1,0 +1,38 @@
+# PROBLEM DEFINATION
+
+### 1.Designer:Ganga
+### 2.Client:Shilpa
+### 3.Users:Arun,sarfaraj
+
+# Need statement :Biscuit sandawich making machine
+
+1.1## Questions and answers between clients and designers.
+
+1.What is the size of the machine?
+Ans:4 Cubic feet.
+
+2.What should be the shape of the biscuit?
+Ans:Square,round shape.
+
+3.What should be the budget of the machine?
+Ans:Minimum 4500.
+
+4.What should be the weight of the machine?
+Ans:Minimum 4Kg.
+
+5.What materials should be used to build the machine?
+Ans:Lightweight materials like plastic,steel.
+
+6.What should be the durability of the machine when once it charged?
+Ans:2-3 hours.
+
+7.What type of machine is required?
+Ans:Automatic.
+
+8.What should be the Special features of the machine?
+Ans:It should be eco friendly and user friendly.
+
+9.What should be the other requirements of the machine?
+
+
+ 
