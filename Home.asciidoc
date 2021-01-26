@@ -64,7 +64,8 @@ Ans:It should be non-toxic and higienic.
 
 Ans:Atleast 3 flavours
 
-|S.NO|Objectives|Constraints|Functions|
+
+|Sl.NO|Objectives|Constraints|Functions|
 |----|------|-------|-------|
 |1|Automatic|4 cubic feet|Notification|
 |2|Portable|Budget=4500|Working of the machine for 2-3 hours|
@@ -72,7 +73,7 @@ Ans:Atleast 3 flavours
 |4|Clean and hygenic|Weight of the machine=4kg|Movement of the biscuit|
 |5|Use of lightweight and non toxic materials|Durability=2-3 hours|Detect the biscuit|
 
-#Problem defination
+# Problem defination
 
 To design a automatic biscuit sandawich making machine,it should be hygenic and user friendly,and machine should be portable.It should give well sandawiched biscuits.Provide notification when once it is ready.It should provide good handle to hold.It should be of rupees less than 4500.It should be of 4 cubic feet(size).Weight of the machine should be less than 4kg.It should prepare 2-3 pieces within 2 minutes.Durability of the machine should be 2-3 hours when once it is charged.Warranty of the machine should be atleast 1 year.And it can use different shape of the biscuits to sandawich.And use of light weight and non toxic materials.And machine should fill biscuit with cream appropriately.
 
