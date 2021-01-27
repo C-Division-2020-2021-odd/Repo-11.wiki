@@ -63,6 +63,7 @@ Ans:It should be non-toxic and higienic.
 14.What number of flavours need for the cream?
 
 Ans:Atleast 3 flavor
+
 |Sl.no|objectives|Constrain|Functions|
 |---|---|---|---|
 |1|Automatic|4 cubic feet|Notification|
