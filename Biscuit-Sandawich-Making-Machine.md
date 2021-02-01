@@ -7,61 +7,61 @@
 
 # Need statement :Biscuit sandawich making machine
 
-1.1## Questions and answers between clients and designers.
+## 1.1Questions and answers between clients and designers.
 
-1.What is the size of the machine?
+### 1.What is the size of the machine?
 
 Ans:4 Cubic feet.
 
-2.What should be the shape of the biscuit?
+### 2.What should be the shape of the biscuit?
 
 Ans:Square,round shape.
 
-3.What should be the budget of the machine?
+### 3.What should be the budget of the machine?
 
 Ans:Minimum 4500.
 
-4.What should be the weight of the machine?
+### 4.What should be the weight of the machine?
 
 Ans:Minimum 4Kg.
 
-5.What materials should be used to build the machine?
+### 5.What materials should be used to build the machine?
 
 Ans:Lightweight materials like plastic,steel.
 
-6.What should be the durability of the machine when once it charged?
+### 6.What should be the durability of the machine when once it charged?
 
 Ans:2-3 hours.
 
-7.What type of machine is required?
+### 7.What type of machine is required?
 
 Ans:Automatic.
 
-8.What should be the Special features of the machine?
+### 8.What should be the Special features of the machine?
 
 Ans:It should be eco friendly and user friendly.
 
-9.What should be the other requirements of the machine?
+### 9.What should be the other requirements of the machine?
 
 Ans:It should notify when it is charged and overloaded and biscuits are ready.
 
-10.What should be the warranty of the machine?
+### 10.What should be the warranty of the machine?
 
 Ans:Atleast 1 year.
 
-11.What should be capacity of the machine?
+### 11.What should be capacity of the machine?
 
 Ans:2-3 pieces within two minutes.
 
-12.Machine should be portable or not?
+### 12.Machine should be portable or not?
 
 Ans:Portable.
 
-13.What should be Other features of the machine?
+### 13.What should be Other features of the machine?
 
 Ans:It should be non-toxic and higienic.
 
-14.What number of flavours need for the cream?
+### 14.What number of flavours need for the cream?
 
 Ans:Atleast 3 flavours
 
