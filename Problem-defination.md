@@ -1,5 +1,5 @@
 
-# PROBLEM DEFINATION
+# PROBLEM DEFINITION
 
 ### 1.Designer:Ganga
 ### 2.Client:Shilpa
