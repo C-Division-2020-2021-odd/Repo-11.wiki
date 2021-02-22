@@ -3,7 +3,7 @@
 
 ### 1.Designer:Ganga
 ### 2.Client:Shilpa
-### 3.Users:Arun,sarfaraj
+### 3.Users:Sarfaraz,Arun
 
 # Need statement :Biscuit sandawich making machine
 
