@@ -20,3 +20,11 @@
 ## 1.Biscuit handling unit
 ## 2.Cream holding unit
 ## 3.Interface unit
+## Assign weightage for the stated Objectives
+|Objectives|Weightage|
+|---|---|
+|Safety|8|
+|Ease of use|10|
+|Portability|7|
+|Use of standard parts|6|
+|Cost|8|
