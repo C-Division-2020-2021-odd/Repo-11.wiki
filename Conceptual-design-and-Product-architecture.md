@@ -28,3 +28,49 @@
 |Portability|7|
 |Use of standard parts|6|
 |Cost|8|
+# PUGH Chart
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|---|---|---|---|---|---|
+|Safety|8|Datum|++|+|+|
+|Ease of use|10|Datum|+|+|++|
+|Portability|7|Datum|++|-|-|
+|Use of standard parts|6|Datum|+|-|-|
+|Cost|8|Datum|0|0|0|
+|+ Score|---|---|46|18|28|
+|- Score|---|---|0|13|13|
+|Total|---|---|46|5|15|
+### The Best Concept selected is Design 2
+# Justification
+## Design Idea No.1
+|Objective|Score given|Justification|
+|---|---|---|
+|Safety|7|It is safe to use as it does not involve complex mechanism|
+|Ease of use|8|It is very easy to use as no many standard parts are used|
+|Portability|4|It is not portable|
+|Use of standard parts|5|No complex standard parts are used|
+|Cost|4|It is not costly cheap in price|
+## Design Idea No. 2
+|Objective|Score given|Justification|
+|---|---|---|
+|Safety|8|It is very safe to use of less weight|
+|Ease of use|10|It is very easy to use|
+|Portability|7|It is easily movable as wheels are fixed under the model|
+|Use of standard parts|6|Standard parts are not many used|
+|Cost|8|Well within the budget|
+## Design Idea No. 3
+|Objective|Score given|Justification|
+|---|---|---|
+|Safety|8|It is safe to use but heavy|
+|Ease of use|10|It is easy to use|
+|Portability|7|It is movable|
+|Use of standard parts|5|No many complicated parts are used|
+|Cost|8|It is cheap|
+## Design Idea No. 4
+|Objective|Score given|Justifucation|
+|---|---|---|
+|Safety|8|Safe to use|
+|Ease of use|9|Easy to use|
+|Portability|8|Not movable|
+|Use of standard parts|8|Very less number of standard parts are used|
+|Cost|8|Bit costlier|
+
