@@ -20,6 +20,10 @@
 ## 1.Biscuit handling unit
 ## 2.Cream holding unit
 ## 3.Interface unit
+# Morphological Chart
+|SI.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|---|---|---|---|---|---|
+|Sensing the object|![](https://www.google.com/url?sa=i&url=https%3A%2F%2Frobokits.co.in%2Fsensors%2Fir-and-pir-sensors%2Fir-obstacle-sensor-module&psig=AOvVaw3Bg9b9loMvAOb_dfkDmavt&ust=1614918488150000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLD-orfmle8CFQAAAAAdAAAAABAV)
 ## Assign weightage for the stated Objectives
 |Objectives|Weightage|
 |---|---|
