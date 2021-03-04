@@ -24,6 +24,8 @@
 ![](https://github.com/C-Division-2020-2021-odd/Repo-11/blob/main/sarfaraz.png?raw=true)
 ## Disign 2
 ![](https://github.com/C-Division-2020-2021-odd/Repo-11/blob/main/Untitledaaaaa.png?raw=true)
+## Disign 3
+
 # Morphological Chart
 |SI.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---|---|---|---|---|---|
