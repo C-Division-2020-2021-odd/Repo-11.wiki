@@ -27,6 +27,7 @@
 ## Disign 3
 ![](https://github.com/C-Division-2020-2021-odd/Repo-11/blob/main/223.png?raw=true)
 ## Disign 4
+![](https://github.com/C-Division-2020-2021-odd/Repo-11/blob/main/klk3.png?raw=true)
 
 
 ges&cd=vfe&ve
