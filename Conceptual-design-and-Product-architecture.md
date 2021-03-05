@@ -27,10 +27,9 @@
 ## Disign 3
 ![](https://github.com/C-Division-2020-2021-odd/Repo-11/blob/main/223.png?raw=true)
 
-# Morphological Chart
-|SI.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
-|---|---|---|---|---|---|
-|Sensing the object|![](https://www.google.com/url?sa=i&url=https%3A%2F%2Frobokits.co.in%2Fsensors%2Fir-and-pir-sensors%2Fir-obstacle-sensor-module&psig=AOvVaw3Bg9b9loMvAOb_dfkDmavt&ust=1614918488150000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLD-orfmle8CFQAAAAAdAAAAABAV)
+ges&cd=vfe&ve
+
+|Sensing the object|![](https://www.google.com/url?sa=i&url=https%3A%2F%2Frobokits.co.in%2Fsensors%2Fir-and-pir-sensors%2Fir-obstacle-sensor-module&psig=AOvVaw3Bg9b9loMvAOb_dfkDmavt&ust=1614918488150000&source=imad=0CAIQjRxqFwoTCLD-orfmle8CFQAAAAAdAAAAABAV)
 ## Assign weightage for the stated Objectives
 |Objectives|Weightage|
 |---|---|
