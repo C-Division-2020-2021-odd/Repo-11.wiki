@@ -20,6 +20,9 @@
 ## 1.Biscuit handling unit
 ## 2.Cream holding unit
 ## 3.Interface unit
+
+# 2.5 Morphological chart
+![morphology](https://github.com/C-Division-2020-2021-odd/Repo-11/blob/main/morphology%20(2)_page-0001.jpg)
 ## Design 1
 ![](https://github.com/C-Division-2020-2021-odd/Repo-11/blob/main/sarfaraz.png?raw=true)
 ## Disign 2
