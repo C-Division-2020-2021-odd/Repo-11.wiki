@@ -93,4 +93,4 @@ ges&cd=vfe&ve
 |Use of standard parts|8|Very less number of standard parts are used|
 |Cost|8|Bit costlier|
 ## Circuit diagram
-![](https://user-images.githubusercontent.com/77484072/112292464-1db16180-8cb7-11eb-8556-454fc26710fb.png)
+
