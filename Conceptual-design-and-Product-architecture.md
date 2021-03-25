@@ -94,4 +94,5 @@ ges&cd=vfe&ve
 |Cost|8|Bit costlier|
 ## Circuit diagram
 ![](https://user-images.githubusercontent.com/77484072/112509700-b8449a00-8db6-11eb-860e-3e7794a4ae9c.png)
-
+## Battery sizing and Motor sizing
+![](https://user-images.githubusercontent.com/77484072/112510547-88e25d00-8db7-11eb-84e2-ddafdee5b811.png)
