@@ -96,3 +96,5 @@ ges&cd=vfe&ve
 ![](https://user-images.githubusercontent.com/77484072/112509700-b8449a00-8db6-11eb-860e-3e7794a4ae9c.png)
 ## Battery sizing and Motor sizing
 ![](https://user-images.githubusercontent.com/77484072/112510547-88e25d00-8db7-11eb-84e2-ddafdee5b811.png)
+## Bill of materials
+![](https://user-images.githubusercontent.com/77484072/112514631-8550d500-8dbb-11eb-891c-38cd5b0141da.png)
