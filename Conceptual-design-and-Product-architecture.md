@@ -98,3 +98,7 @@ ges&cd=vfe&ve
 ![](https://user-images.githubusercontent.com/77484072/112510547-88e25d00-8db7-11eb-84e2-ddafdee5b811.png)
 ## Bill of materials
 ![](https://user-images.githubusercontent.com/77484072/112514631-8550d500-8dbb-11eb-891c-38cd5b0141da.png)
+
+## 3D MODEL
+
+![j](https://github.com/C-Division-2020-2021-odd/Repo-11/blob/main/Autodesk%20Inventor%20Professional%202021%2026-03-2021%2011_17_39.png?raw=true)
